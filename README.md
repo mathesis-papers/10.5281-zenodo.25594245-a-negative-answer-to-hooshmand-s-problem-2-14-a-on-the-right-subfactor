@@ -5,13 +5,15 @@
 We answer Hooshmand's Problem 2.14(a) (arXiv:2604.08724v1, §2.2, p. 13) negatively by deleting one choice from an infinite run of the right subfactor algorithm. The deleted point remains uncovered, so no subset of an infinite group makes every run infinite and maximal. For a nonempty subset of a countable group, fix any finite prefix admitting an infinite continuation. Among its infinite continuations, the maximal runs form a dense Gδ set that is never Fσ. Continuum many nonmaximal continuations have pairwise incomparable covered sets.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25594246](https://doi.org/10.5281/zenodo.25594246)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25594245](https://doi.org/10.5281/zenodo.25594245)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [hooshmand-2026-problem-2-14a](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hooshmand-2026-problem-2-14a?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hooshmand-2026-problem-2-14a?version=1
+Haobo Ma, Wenlin Zhang (2026). A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm. Mathesis, version 1. https://doi.org/10.5281/zenodo.25594246
 
 ## Statement progress
 
