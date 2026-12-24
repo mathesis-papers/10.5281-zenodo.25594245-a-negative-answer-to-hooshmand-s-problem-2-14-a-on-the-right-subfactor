@@ -1,0 +1,23 @@
+{
+  "id": "hooshmand-2026-problem-2-14a",
+  "revision": 1,
+  "problem_ids": [
+    "hooshmand-2026-problem-2-14a"
+  ],
+  "topic": "Hooshmand's Problem 2.14(a) on infinite maximal runs of the right subfactor algorithm",
+  "title": "A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "We answer Hooshmand's Problem 2.14(a) (arXiv:2604.08724v1, §2.2, p. 13) negatively by deleting one choice from an infinite run of the right subfactor algorithm. The deleted point remains uncovered, so no subset of an infinite group makes every run infinite and maximal. For a nonempty subset of a countable group, fix any finite prefix admitting an infinite continuation. Among its infinite continuations, the maximal runs form a dense Gδ set that is never Fσ. Continuum many nonmaximal continuations have pairwise incomparable covered sets.",
+  "summary": "For nonempty A, any infinite subset of the choices of an infinite run can be enumerated in any order to give another run. Among the original choices, it covers exactly those retained. In a countable group, after any prefix admitting an infinite continuation, maximal runs form a dense Gδ set that is not Fσ among the infinite continuations.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Arith/Additive/HooshmandProblem214a.lean"
+}

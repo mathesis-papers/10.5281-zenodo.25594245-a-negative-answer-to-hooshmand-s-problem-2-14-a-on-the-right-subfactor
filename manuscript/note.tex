@@ -1,0 +1,169 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Infinite groups and greedy coverings, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A negative answer to Hooshmand's Problem~2.14(a)\\on the right subfactor algorithm}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Hooshmand's Problem~2.14(a) (arXiv:2604.08724v1, \S2.2, p.~13)
+negatively by deleting one choice from an infinite run of the right
+subfactor algorithm. The deleted point remains uncovered, so no subset
+of an infinite group makes every run infinite and maximal.
+For a nonempty subset of a countable group, fix any finite prefix
+admitting an infinite continuation. Among its infinite continuations,
+the maximal runs form a dense $G_\delta$ set that is never $F_\sigma$.
+Continuum many nonmaximal continuations have pairwise incomparable
+covered sets.
+\end{abstract}
+
+Hooshmand's Problem~2.14(a) \cite[p.~13]{H} reads
+``Find an infinite group $G$ with a subset $A$ such that:
+a) all RSFA sequences related to $A$ are infinite and maximal.''
+
+We use the union version of the right subfactor algorithm (RSFA)
+\cite[\S2.2, pp.~11--12]{H}. Write
+$D=A^{-1}A=\{a^{-1}b:a,b\in A\}$ and $Dg=\{dg:d\in D\}$.
+The first choice $g_0$ is arbitrary. After $g_0,\ldots,g_n$, stop if
+$\bigcup_{i=0}^n Dg_i=G$. Otherwise choose $g_{n+1}$ outside this
+union. A run continues until it stops or makes infinitely many choices.
+Its \emph{covered set} is $\bigcup_n Dg_n$ over all choices.
+The run \emph{misses} $x\in G$ if $x$ lies outside this set.
+It is \emph{maximal} if its covered set equals $G$.
+
+For nonempty $A$, join distinct $g,h$ when $hg^{-1}\in D$.
+Then $Dg$ is the closed neighbourhood of $g$. Kabenyuk
+\cite[Lemma~2(i), p.~2]{F} identified right subfactors with maximal
+independent sets in this Cayley graph. See also \cite[\S1, pp.~1--2]{K}.
+
+The next observation follows from Hooshmand's extension criterion
+\cite[(14), p.~11]{H} and the enumeration argument in the proof of
+\cite[Lemma~2.9, p.~12]{H}.
+
+\begin{theorem}\label{trace}
+Let $A$ be a nonempty subset of a group $G$, put $D=A^{-1}A$, and
+let $B$ be the image of an infinite RSFA run for $A$.
+Every enumeration without repetition of any infinite $C\subseteq B$
+is a run, with $B\cap\bigcup_{c\in C}Dc=C$.
+\end{theorem}
+\begin{proof}
+For choices $g_i,g_j$ with $i<j$, the rule gives $g_j\notin Dg_i$.
+Since $D^{-1}=D$, also $g_i\notin Dg_j$. Moreover $1\in D$,
+so the choices are distinct and $B\cap Dg_i=\{g_i\}$. This proves
+the formula. In any ordering of $C$, the next point witnesses that
+each finite prefix leaves a point uncovered and is itself a legal choice.
+\end{proof}
+
+\begin{corollary}\label{main}
+For every subset $A$ of an infinite group $G$, there is a finite RSFA run
+for $A$ or an injective infinite run that misses some point of $G$,
+hence is not maximal.
+\end{corollary}
+
+\begin{proof}
+For $A=\varnothing$ take any sequence of distinct elements of $G$.
+Every translate is empty. Otherwise, if no finite run exists, start at
+the identity and recursively choose an uncovered point. Such a point
+always exists, since a covering prefix would itself be a finite run.
+By Theorem~\ref{trace} the tail starting at $g_1$ is a run missing $g_0$.
+\end{proof}
+
+Thus the hypothesis of Question~2.15 \cite[p.~13]{H} is impossible.
+
+\newpage
+\section{Maximality after a prescribed prefix}
+
+For $A=\{0,1\}$ in $\mathbb Z$, the nonnegative even integers miss $-2$
+and all even integers cover $\mathbb Z$, since $D=\{-1,0,1\}$
+\cite[Example~2.11]{H}. Hooshmand's Corollary~2.10 \cite[p.~12]{H}
+gives maximal extensions of nonempty countable independent sets in countable groups.
+We compare infinite extensions, allowing finite runs elsewhere.
+
+\begin{theorem}\label{extensions}
+Let $G$ be a countable group and $\varnothing\ne A\subseteq G$. Fix a finite prefix $p$,
+possibly empty, of an infinite RSFA run for $A$. In the space $X_p$ of infinite
+runs starting with $p$, basic open sets prescribe finitely many initial
+choices. The maximal runs form a dense $G_\delta$ (a countable intersection
+of open sets) which is never $F_\sigma$ (a countable union of closed sets).
+There are $2^{\aleph_0}$ nonmaximal runs in $X_p$ with pairwise incomparable
+covered sets.
+\end{theorem}
+
+\begin{proof}
+Take any prefix extending $p$ that occurs in $X_p$. Keep the entire image
+of an infinite run with this prefix. Scan an enumeration of $G$, adding
+each point $x$ outside $\bigcup_{b\in S} Db$ for the current set $S$. Symmetry of $D$
+preserves pairwise avoidance, and each point is covered by the time it
+is scanned. Enumerate the enlarged set starting with the prescribed
+choices. As in the proof of Theorem~\ref{trace}, pairwise avoidance makes this
+an infinite run. It covers $G$, proving density. For each $x\in G$, runs covering
+$x$ form an open set since a finite prefix witnesses coverage. Intersect
+these sets over $G$ to obtain the $G_\delta$ assertion.
+
+Fix a maximal run starting with $p$ and list its remaining choices as
+$b_0,b_1,\ldots$. Keep $p$ and choose one term from each pair
+$(b_{2j},b_{2j+1})$, $j\ge0$, in pair order. Theorem~\ref{trace}
+shows that every discarded point stays uncovered. At any pair where
+two selections differ, each covers a point missed by the other.
+
+Now read an infinite binary sequence one bit at a time. After $p$,
+output the first unused $b_j$ on a one and the first unused even-indexed
+$b_j$ on a zero. Theorem~\ref{trace} gives a run in $X_p$. The map is
+continuous for the prefix topologies, since the first $k$ bits determine
+the first $k$ new choices. Infinitely many ones exhaust the list, since
+the $k$th one ensures that at least the first $k$ terms have appeared.
+Finitely many ones leave infinitely many odd-indexed terms uncovered.
+
+If the maximal runs were a countable union of closed sets, so would be
+their inverse image, the sequences with infinitely many ones. Write this
+union as $\bigcup_{n\ge0} F_n$. Starting with the empty word, at stage $n$
+extend the current word by zeros forever. This sequence lies outside
+$F_n$, so some finite extension by zeros forces avoidance of $F_n$
+by closedness. Append a one to that extension and continue. The resulting
+sequence has infinitely many ones and avoids every $F_n$, a contradiction.
+\end{proof}
+
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Arith/Additive/HooshmandProblem214a.lean}{\texttt{HooshmandProblem214a.result}}
+proves Corollary~\ref{main}, including noncoverage of every finite prefix
+in the infinite case. The
+\href{https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Arith/Additive/HooshmandProblem214b.lean}{definitions of the choice and covering conditions}
+count a stop at index $N$ as $N+1$ choices.
+Theorems~\ref{trace} and~\ref{extensions} rely on the written arguments above.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{H} M.~H. Hooshmand, \emph{Subindices and subfactors of infinite groups
+and numbers}, \href{https://arxiv.org/abs/2604.08724v1}{arXiv:2604.08724v1}
+(2026).
+\bibitem{F} M.~Kabenyuk, \emph{Factors in finite groups and well-covered graphs},
+\href{https://arxiv.org/abs/2602.06770v1}{arXiv:2602.06770v1} (2026).
+\bibitem{K} M.~Kabenyuk, \emph{Factors in infinite groups},
+\href{https://arxiv.org/abs/2602.22876v1}{arXiv:2602.22876v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

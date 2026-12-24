@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 54499,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "fa972096bef2ae07b331102e127d85cd99d88d4d4dc643b6b64a1afb2efab671",
+      "sha256": "fa972096bef2ae07b331102e127d85cd99d88d4d4dc643b6b64a1afb2efab671"
+    },
+    "source": {
+      "bytes": 5309,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "02e699e98ee5f63b29f4732e91df9bdb7d2b841ea58378b314ade2f47b99ed0a",
+      "sha256": "02e699e98ee5f63b29f4732e91df9bdb7d2b841ea58378b314ade2f47b99ed0a"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Hooshmand's Problem 2.14(a) (arXiv:2604.08724v1, §2.2, p. 13) negatively by deleting one choice from an infinite run of the right subfactor algorithm. The deleted point remains uncovered, so no subset of an infinite group makes every run infinite and maximal. For a nonempty subset of a countable group, fix any finite prefix admitting an infinite continuation. Among its infinite continuations, the maximal runs form a dense Gδ set that is never Fσ. Continuum many nonmaximal continuations have pairwise incomparable covered sets.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Arith/Additive/HooshmandProblem214a.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 54499,
+      "sha256": "fa972096bef2ae07b331102e127d85cd99d88d4d4dc643b6b64a1afb2efab671",
+      "url": "/api/v1/collected-papers/hooshmand-2026-problem-2-14a/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T11:56:26.488672861Z",
+    "record": "hooshmand-2026-problem-2-14a",
+    "repository_name": "10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor",
+    "source": {
+      "bytes": 5309,
+      "sha256": "02e699e98ee5f63b29f4732e91df9bdb7d2b841ea58378b314ade2f47b99ed0a",
+      "url": "/api/v1/collected-papers/hooshmand-2026-problem-2-14a/files/source?version=1"
+    },
+    "title": "A negative answer to Hooshmand's Problem 2.14(a) on the right subfactor algorithm",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T11:56:26.488672861Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "hooshmand-2026-problem-2-14a"
+  }
+}
